@@ -1,0 +1,32 @@
+@media (max-width: 576px) {
+    .navbar {
+        background-color: rgba(255, 255, 255, 0.573) !important;
+    }
+
+   
+    .navbar-nav {
+        gap: 1px;
+    }
+    .like-count h3 {
+        width: 234px;
+        font-weight: 600;
+        font-size: 25px;
+    }
+
+    .hero-text h1 {
+        font-weight: 400;
+        width: 224px;
+    }
+
+    .btn-danger {
+        padding: 6px 13px;
+    }
+
+    .h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+        /* margin-top: 0; */
+        margin-bottom: .5rem;
+        font-weight: 400;
+        line-height: 1.2;
+        color: var(--bs-heading-color);
+    } 
+}
